@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кружок — соцсеть для своих</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top">Кружок</a>
+
+      <nav class="nav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#features">Возможности</a></li>
+          <li><a class="nav__link" href="#feed">Лента</a></li>
+          <li><a class="nav__link" href="#start">Как начать</a></li>
+        </ul>
+      </nav>
+
+      <a class="button" href="#join">Войти</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__label">Соцсеть для своих</p>
+          <h1 class="hero__title">Делитесь моментами.</h1>
+          <p class="hero__lead">Кружок — место для постов, лайков и людей с похожими интересами. Просто и красиво.</p>
+
+          <div class="hero__buttons">
+            <a class="button" href="#join">Создать аккаунт</a>
+            <a class="button button--ghost" href="#feed">Смотреть ленту</a>
+          </div>
+        </div>
+
+        <div class="hero__side">
+          <div class="chat">
+            <p class="bubble">Привет! Ты уже видел новый пост?</p>
+            <p class="bubble bubble--me">Ещё нет. Скинь ссылку!</p>
+            <p class="bubble">Держи. Там фото с выходных.</p>
+            <p class="bubble bubble--me">Ставлю лайк.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section__title">Что умеет Кружок</h2>
+        <p class="section__subtitle">Три простые вещи, ради которых мы всё затеяли.</p>
+
+        <div class="features">
+          <article class="feature">
+            <div class="feature__icon">✎</div>
+            <h3 class="feature__title">Посты</h3>
+            <p class="feature__text">Пишите короткие записи и добавляйте к ним картинки.</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature__icon feature__icon--pink">♥</div>
+            <h3 class="feature__title">Лайки</h3>
+            <p class="feature__text">Отмечайте то, что понравилось, и сохраняйте лучшее.</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature__icon feature__icon--green">☺</div>
+            <h3 class="feature__title">Друзья</h3>
+            <p class="feature__text">Читайте друзей и находите людей со своими интересами.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gray" id="feed">
+      <div class="container">
+        <h2 class="section__title">Свежие посты</h2>
+        <p class="section__subtitle">Вот так выглядит лента в Кружке.</p>
+
+        <div class="feed-layout">
+          <div class="feed">
+            <article class="post">
+              <header class="post__head">
+                <div class="avatar avatar--pink">А</div>
+                <div class="post__meta">
+                  <p class="post__name">Алина</p>
+                  <p class="post__time">2 часа назад</p>
+                </div>
+                <button class="follow">Подписаться</button>
+              </header>
+              <p class="post__text">Сегодня впервые испекла хлеб сама. Получилось почти как в магазине!</p>
+              <div class="post__image post__image--sunset"></div>
+              <footer class="post__actions">
+                <button class="action">Нравится 24</button>
+                <button class="action">Ответы 5</button>
+                <button class="action action--save">Сохранить</button>
+              </footer>
+            </article>
+
+            <article class="post">
+              <header class="post__head">
+                <div class="avatar avatar--violet">Т</div>
+                <div class="post__meta">
+                  <p class="post__name">Тимур</p>
+                  <p class="post__time">вчера</p>
+                </div>
+                <button class="follow">Подписаться</button>
+              </header>
+              <p class="post__text">Закончил свой первый сайт на Flexbox. Кто хочет посмотреть? Пишите в комментариях.</p>
+              <footer class="post__actions">
+                <button class="action">Нравится 58</button>
+                <button class="action">Ответы 12</button>
+                <button class="action action--save">Сохранить</button>
+              </footer>
+            </article>
+
+            <article class="post">
+              <header class="post__head">
+                <div class="avatar avatar--mint">М</div>
+                <div class="post__meta">
+                  <p class="post__name">Мария</p>
+                  <p class="post__time">2 дня назад</p>
+                </div>
+                <button class="follow">Подписаться</button>
+              </header>
+              <p class="post__text">Какой фильм посмотреть на выходных? Посоветуйте что-нибудь весёлое.</p>
+              <div class="post__image post__image--ocean"></div>
+              <footer class="post__actions">
+                <button class="action">Нравится 31</button>
+                <button class="action">Ответы 27</button>
+                <button class="action action--save">Сохранить</button>
+              </footer>
+            </article>
+          </div>
+
+          <aside class="aside">
+            <h3 class="aside__title">Популярные темы</h3>
+            <ul class="tags">
+              <li class="tag">#музыка</li>
+              <li class="tag">#игры</li>
+              <li class="tag">#фото</li>
+              <li class="tag">#кино</li>
+              <li class="tag">#еда</li>
+              <li class="tag">#спорт</li>
+              <li class="tag">#учёба</li>
+              <li class="tag">#код</li>
+            </ul>
+            <h3 class="aside__title">Кого читать</h3>
+            <ul class="people">
+              <li class="person">
+                <div class="avatar avatar--small avatar--violet">Т</div>
+                <span class="person__name">Тимур</span>
+                <a class="person__link" href="#join">+ Читать</a>
+              </li>
+              <li class="person">
+                <div class="avatar avatar--small avatar--pink">А</div>
+                <span class="person__name">Алина</span>
+                <a class="person__link" href="#join">+ Читать</a>
+              </li>
+              <li class="person">
+                <div class="avatar avatar--small avatar--mint">М</div>
+                <span class="person__name">Мария</span>
+                <a class="person__link" href="#join">+ Читать</a>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <!-- подвал: шаг 10 -->
+  </footer>
+</body>
+</html>

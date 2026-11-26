@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Меню и статья -->
+  <div class="layout">
+    <aside class="layout__side">
+      <p>Разделы</p>
+      <p>Новости</p>
+      <p>Архив</p>
+    </aside>
+    <aside class="layout__side">
+      <p>Разделы</p>
+      <p>Новости</p>
+      <p>Архив</p>
+    </aside>
+    <article class="layout__text">
+      <h3>Статья</h3>
+      <p>Меню слева шириной 200px. Статья забирает всё остальное место.</p>
+    </article>
+  </div>
+
+  <!-- Галерея плиток -->
+  <section class="tiles">
+    <div class="tile tile--orange">Лес</div>
+    <div class="tile tile--blue">Море</div>
+    <div class="tile tile--green">Горы</div>
+    <div class="tile tile--blue">Небо</div>
+    <div class="tile tile--green">Поле</div>
+    <div class="tile tile--orange">Закат</div>
+  </section>
+
+  <!-- Новость дня -->
+  <section class="news">
+    <article class="news__item news__item--main">
+      <h3>Главная новость</h3>
+      <p>Эта карточка занимает 2 колонки и 2 строки.</p>
+    </article>
+    <article class="news__item">Новость 2</article>
+    <article class="news__item">Новость 3</article>
+    <article class="news__item">Новость 4</article>
+    <article class="news__item">Новость 5</article>
+  </section>
+
+  <!-- Макет страницы -->
+  <div class="page">
+    <header class="page__header">Шапка</header>
+    <aside class="page__sidebar">Меню</aside>
+    <main class="page__main">Контент страницы</main>
+    <footer class="page__footer">Футер</footer>
+  </div>
+
+  <!-- Центр в одну строку -->
+  <section class="hero">
+    <h2 class="hero__title">Скоро открытие</h2>
+  </section>
+
+  <!-- Карточки курсов -->
+  <section class="courses">
+    <article class="course">
+      <h3>HTML</h3>
+      <p>Структура страницы.</p>
+    </article>
+    <article class="course">
+      <h3>CSS</h3>
+      <p>Цвета и сетки.</p>
+    </article>
+    <article class="course">
+      <h3>Figma</h3>
+      <p>Макет сайта.</p>
+    </article>
+    <article class="course">
+      <h3>Git</h3>
+      <p>История кода.</p>
+    </article>
+    <article class="course">
+      <h3>Python</h3>
+      <p>Первый язык.</p>
+    </article>
+  </section>
+
+  <!-- Тарифы: grid + flex -->
+  <section class="plans">
+    <article class="plan">
+      <h3>Старт</h3>
+      <p>1 урок в неделю.</p>
+      <button class="plan__btn" type="button">Выбрать</button>
+    </article>
+    <article class="plan">
+      <h3>Плюс</h3>
+      <p>3 урока в неделю, домашние задания, проверка работ и чат с учителем.</p>
+      <button class="plan__btn" type="button">Выбрать</button>
+    </article>
+    <article class="plan">
+      <h3>Команда</h3>
+      <p>Занятия для группы.</p>
+      <button class="plan__btn" type="button">Выбрать</button>
+    </article>
+  </section>
+</body>
+</html>

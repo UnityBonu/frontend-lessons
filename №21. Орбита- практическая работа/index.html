@@ -1,25 +1,243 @@
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Орбита — планетарий</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@500;700&display=swap">
-  <link rel="stylesheet" href="reset.css">
-  <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Орбита - планетарий</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@500;700&display=swap">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
-  <header class="header">
-    <!-- шапка: шаг 2 -->
-  </header>
+    <header class="header">
+        <div class="container">
+            <a class="logo" href="#top">Орбита</a>
+            <nav class="nav" aria-label="Главное меню">
+                <ul class="nav__list">
+                    <li class="nav__item"><a class="nav__link" href="#about">О нас</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#planets">Планеты</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#schedule">Сеансы</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#prices">Цены</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#faq">Вопросы</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-  <main>
-    <!-- секции страницы: шаги 3–8 -->
-  </main>
+    <main>
+        <section class="hero" id="top">
+            <div class="container">
+                <p class="hero__label">Планетарий · сеансы каждый день</p>
+                <h1 class="hero__title">Вселенная начинается здесь</h1>
+                <p class="hero__text">Садитесь под купол, выключайте свет и отправляйтесь к
+                    планетам, звёздам и чёрным дырам. Скафандр не нужен.</p>
+                <a class="button" href="#schedule">Выбрать сеанс</a>
+                <a class="button button--ghost" href="#about">Узнать больше</a>
+            </div>
+        </section>
 
-  <footer class="footer">
-    <!-- подвал: шаг 9 -->
-  </footer>
+        <section class="section" id="about">
+            <div class="container">
+                <h2 class="section__title">Что такое «Орбита»</h2>
+                <p class="section__text">Это зал с куполом, на который проецируется небо. Вы
+                    видите звёзды так, будто стоите в космосе. Ведущий рассказывает, а вопросы
+                    можно задавать прямо во время сеанса.</p>
+                <ul class="stats">
+                    <li class="stats__item">
+                        <strong class="stats__number">360°</strong>
+                        <span class="stats__text">купол вокруг вас</span>
+                    </li>
+                    <li class="stats__item">
+                        <strong class="stats__number">8</strong>
+                        <span class="stats__text">планет в программе</span>
+                    </li>
+                    <li class="stats__item">
+                        <strong class="stats__number">45 мин</strong>
+                        <span class="stats__text">длится один сеанс</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section section--dark" id="planets">
+            <div class="container">
+                <h2 class="section__title">Герои программы</h2>
+                <p class="section__text">Четыре планеты, которые мы показываем чаще всего.
+                    Каждую можно рассмотреть на куполе так близко, как никогда в телескоп.</p>
+                <article class="planet">
+                    <span class="planet__badge">Хит</span>
+                    <img class="planet__image" src="images/mars.jpg" alt="Планета Марс"
+                        width="110" height="110">
+                    <h3 class="planet__name">Марс</h3>
+                    <p class="planet__text">Красная пустыня и самая высокая гора Солнечной
+                        системы.</p>
+                </article>
+                <article class="planet">
+                    <span class="planet__badge">Жарко</span>
+                    <img class="planet__image" src="images/venus.jpg" alt="Планета Венера"
+                        width="110" height="110">
+                    <h3 class="planet__name">Венера</h3>
+                    <p class="planet__text">Самая жаркая планета, хотя не самая близкая к
+                        Солнцу.</p>
+                </article>
+                <article class="planet">
+                    <span class="planet__badge">Гигант</span>
+                    <img class="planet__image" src="images/jupiter.jpg" alt="Планета Юпитер"
+                        width="110" height="110">
+                    <h3 class="planet__name">Юпитер</h3>
+                    <p class="planet__text">Газовый гигант с вечным штормом — Большим красным
+                        пятном.</p>
+                </article>
+                <article class="planet">
+                    <span class="planet__badge">Кольца</span>
+                    <img class="planet__image" src="images/saturn.jpg" alt="Планета Сатурн"
+                        width="110" height="110">
+                    <h3 class="planet__name">Сатурн</h3>
+                    <p class="planet__text">Знаменит ледяными кольцами и легче воды по
+                        плотности.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="schedule">
+            <div class="container">
+                <h2 class="section__title">Расписание сеансов</h2>
+
+                <table class="schedule">
+                    <caption class="schedule__caption">Сеансы на каждый день</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Время</th>
+                            <th scope="col">Программа</th>
+                            <th scope="col">Длительность</th>
+                            <th scope="col">Возраст</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><time datetime="10:00">10:00</time></td>
+                            <td>Путешествие по Солнечной системе</td>
+                            <td>45 мин</td>
+                            <td>6+</td>
+                        </tr>
+                        <tr>
+                            <td><time datetime="12:30">12:30</time></td>
+                            <td>Чёрные дыры без страха</td>
+                            <td>50 мин</td>
+                            <td>10+</td>
+                        </tr>
+                        <tr>
+                            <td><time datetime="15:00">15:00</time></td>
+                            <td>Звёздное небо этой ночи</td>
+                            <td>40 мин</td>
+                            <td>6+</td>
+                        </tr>
+                        <tr>
+                            <td><time datetime="18:00">18:00</time></td>
+                            <td>Есть ли жизнь на других планетах?</td>
+                            <td>55 мин</td>
+                            <td>12+</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section section--dark" id="prices">
+            <div class="container">
+                <h2 class="section__title">Билеты и цены</h2>
+                <p class="section__text">Выберите билет, который подходит вам. Цены указаны в звёздах.</p>
+                <article class="price">
+                    <h3 class="price__name">Детский</h3>
+                    <p class="price__value">300 ★</p>
+                    <ul class="price__list">
+                        <li>Для детей до 12 лет</li>
+                        <li>Любой сеанс с отметкой 6+</li>
+                        <li>Звёздная карта в подарок</li>
+                    </ul>
+                </article>
+                <article class="price price--best">
+                    <span class="price__badge">Выбор зрителей</span>
+                    <h3 class="price__name">Взрослый</h3>
+                    <p class="price__value">500 ★</p>
+                    <ul class="price__list">
+                        <li>Для гостей от 12 лет</li>
+                        <li>Любой сеанс из расписания</li>
+                        <li>Место на куполе по выбору</li>
+                    </ul>
+                </article>
+                <article class="price">
+                    <h3 class="price__name">Семейный</h3>
+                    <p class="price__value">1200 ★</p>
+                    <ul class="price__list">
+                        <li>2 взрослых и 2 ребёнка</li>
+                        <li>Любой сеанс с отметкой 6+</li>
+                        <li>Скидка 25% на всю семью</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="faq">
+            <div class="container">
+                <h2 class="section__title">Частые вопросы</h2>
+                <details class="faq">
+                    <summary class="faq__question">Нужно ли приходить за...</summary>
+                    <p class="faq__answer">Лучше за 15 минут до начала.</p>
+                </details>
+                <details class="faq">
+                    <summary class="faq__question">Можно ли прийти с ре...</summary>
+                    <p class="faq__answer">Да. У каждого сеанса в распи...</p>
+                </details>
+                <details class="faq">
+                    <summary class="faq__question">Можно ли фотографиро...</summary>
+                    <p class="faq__answer">Можно, но без вспышки: она м...</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <section class="section section--dark" id="tickets">
+            <div class="container">
+                <h2 class="section__title">Купить билет</h2>
+
+                <form class="form" action="#" method="post">
+                    <fieldset class="form__group">
+                        <legend class="form__legend">Ваши данные</legend>
+
+                        <label class="form__label" for="name">Имя</label>
+                        <input class="form__input" id="name" name="name" type="text"
+                            placeholder="Как вас зовут?" required>
+
+                        <label class="form__label" for="email">Email</label>
+                        <input class="form__input" id="email" name="email" type="email"
+                            placeholder="name@example.com" required>
+
+                        <label class="form__label" for="session">Сеанс</label>
+                        <select class="form__input" id="session" name="session">
+                            <option value="10">10:00 — Солнечная система</option>
+                            <option value="12:30">12:30 — Чёрные дыры</option>
+                            <option value="15">15:00 — Звёздное небо</option>
+                            <option value="18">18:00 — Жизнь на других планетах</option>
+                        </select>
+
+                        <label class="form__label" for="count">Количество билетов</label>
+                        <input class="form__input" id="count" name="count" type="number">
+
+                    </fieldset>
+
+                    <button class="button form__button" type="submit">Купить билет</button>
+                </form>
+            </div>
+        </section>
+
+        <div class="container">
+            <p class="footer__logo">Орбита</p>
+            <address class="footer__contacts">Вопросы и группы: <a href="mailto:hello@orbita.example">hello@orbita.example</a></address>
+            <p class="footer__note"><small>© 2026 Планетарий «Орбита». Учебный проект.</small></p>
+        </div>
+    </footer>
+    <a class="to-top" href="#top" aria-label="Наверх">↑</a>
 </body>
 </html>

@@ -1,0 +1,385 @@
+/* ===== 1. База ===== */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+  color: #1d1d1f;
+  background-color: #ffffff;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 96px 0;
+}
+
+.section--gray {
+  background-color: #f5f5f7;
+}
+
+.section__title {
+  margin-bottom: 12px;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  text-align: center;
+}
+
+.section__subtitle {
+  margin-bottom: 56px;
+  color: #6e6e73;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 999px;
+  background-color: #0071e3;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button--ghost {
+  padding: 9px 19px;
+  border: 1px solid #0071e3;
+  background: none;
+  color: #0071e3;
+}
+
+/* ===== 2. Шапка ===== */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #1d1d1f;
+  text-decoration: none;
+}
+
+.nav__list {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav__link {
+  color: #424245;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+/* ===== 3. Hero ===== */
+
+.hero {
+  padding-top: 96px;
+  text-align: center;
+}
+
+.hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero__text {
+  max-width: 760px;
+}
+
+.hero__label {
+  margin-bottom: 12px;
+  color: #bf4800;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.hero__title {
+  margin-bottom: 20px;
+  font-size: 4.5rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.hero__lead {
+  margin-bottom: 32px;
+  color: #6e6e73;
+  font-size: 1.4rem;
+}
+
+.hero__buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 64px;
+}
+
+.hero__side {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 56px 24px;
+  border-radius: 32px;
+  background-color: #f5f5f7;
+}
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.bubble {
+  max-width: 75%;
+  padding: 10px 16px;
+  border-radius: 20px;
+  background-color: #e9e9eb;
+  text-align: left;
+}
+
+.bubble--me {
+  align-self: flex-end;
+  background-color: #0071e3;
+  color: #ffffff;
+}
+
+/* ===== 4. Возможности ===== */
+.features {
+  display: flex;
+  gap: 20px;
+}
+
+.feature {
+  flex: 1;
+  padding: 36px 32px;
+  border-radius: 28px;
+  background-color: #f5f5f7;
+}
+
+.feature__icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 28px;
+  border-radius: 14px;
+  background-color: #0071e3;
+  color: #ffffff;
+  font-size: 1.4rem;
+}
+
+.feature__icon--pink {
+  background-color: #ff375f;
+}
+
+.feature__icon--green {
+  background-color: #30b350;
+}
+
+.feature__title {
+  margin-bottom: 8px;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.feature__text {
+  color: #6e6e73;
+}
+
+/* ===== 5. Лента: раскладка ===== */
+.feed-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.feed {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.aside {
+  flex: 0 0 300px;
+}
+
+/* ===== 6. Пост ===== */
+.post {
+  padding: 24px;
+  border-radius: 24px;
+  background-color: #ffffff;
+}
+
+.post__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.avatar {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.avatar--pink {
+  background-color: #ff375f;
+}
+
+.avatar--violet {
+  background-color: #5e5ce6;
+}
+
+.avatar--mint {
+  background-color: #30b350;
+}
+
+.post__time {
+  color: #6e6e73;
+  font-size: 0.85rem;
+}
+
+.follow {
+  margin-left: auto;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 999px;
+  background-color: #f5f5f7;
+  color: #0071e3;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.post__text {
+  margin-bottom: 16px;
+  font-size: 1.05rem;
+}
+
+.post__image {
+  height: 240px;
+  margin-bottom: 16px;
+  border-radius: 16px;
+}
+
+.post__image--sunset {
+  background: linear-gradient(135deg, #ff9f0a, #ff375f);
+}
+
+.post__image--ocean {
+  background: linear-gradient(135deg, #64d2ff, #0071e3 60%, #5e5ce6);
+}
+
+.post__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.action {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 999px;
+  background-color: #f5f5f7;
+  color: #424245;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.action--save {
+  margin-left: auto;
+}
+
+/* ===== 7. Боковая панель ===== */
+.aside {
+  position: sticky;
+  top: 80px;
+  padding: 24px;
+  border-radius: 24px;
+  background-color: #ffffff;
+}
+
+.aside__title {
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+  list-style: none;
+}
+
+.tag {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: #f5f5f7;
+  font-size: 0.9rem;
+}
+
+.people {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style: none;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar--small {
+  width: 36px;
+  height: 36px;
+  font-size: 0.9rem;
+}
+
+.person__link {
+  margin-left: auto;
+  color: #0071e3;
+  font-weight: 500;
+  text-decoration: none;
+}

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кадр — фотогалерея и журнал</title>
+  <link rel="stylesheet" href="reset.css" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Кадр</a>
+      <nav class="nav">
+        <a href="#gallery">Галерея</a>
+        <a href="#authors">Авторы</a>
+        <a href="#bento">О проекте</a>
+        <a href="#subscribe">Подписка</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="hero-mosaic">
+          <article class="hero-card hero-lead">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80" alt="Туманная долина на рассвете">
+            <div class="photo-overlay">
+              <span class="photo-overlay__tag">Выбор редакции</span>
+              <h1 class="photo-overlay__title">Утренний свет в долине Йосемити</h1>
+            </div>
+          </article>
+
+          <article class="hero-card hero-side1">
+            <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=600&q=80" alt="Архитектура Лондона">
+            <div class="photo-overlay">
+              <span class="photo-overlay__title">Геометрия города</span>
+            </div>
+          </article>
+
+          <article class="hero-card hero-side2">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Портрет в контровом свете">
+            <div class="photo-overlay">
+              <span class="photo-overlay__title">Портрет и тень</span>
+            </div>
+          </article>
+
+          <article class="hero-card hero-wide">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80" alt="Горный хребет в облаках">
+            <div class="photo-overlay">
+              <span class="photo-overlay__title">Экспедиция: туманы Карпат</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <h2>Коллекция кадров</h2>
+
+        <div class="filters">
+          <button class="filter-btn is-active" type="button">Все снимки</button>
+          <button class="filter-btn" type="button">Пейзаж</button>
+          <button class="filter-btn" type="button">Улица</button>
+          <button class="filter-btn" type="button">Портрет</button>
+          <button class="filter-btn" type="button">Архитектура</button>
+          <button class="filter-btn" type="button">Чёрно-белое</button>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item item-wide item-tall">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80" alt="Лес и лучи солнца">
+            <figcaption class="photo-overlay">
+              <span class="photo-overlay__title">Тишина хвойного леса</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=600&q=80" alt="Ночной мегаполис">
+            <figcaption class="photo-overlay">
+              <span class="photo-overlay__title">Неон после дождя</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item item-tall">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Океанский берег">
+            <figcaption class="photo-overlay">
+              <span class="photo-overlay__title">Линия прибоя</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" alt="Стеклянный фасад">
+            <figcaption class="photo-overlay">
+              <span class="photo-overlay__title">Отражения небоскрёба</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item item-wide">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=80" alt="Уличный трамвай">
+            <figcaption class="photo-overlay">
+              <span class="photo-overlay__title">Ритм утреннего проспекта</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80" alt="Студийный портрет">
+            <figcaption class="photo-overlay">
+              <span class="photo-overlay__title">Взгляд в объектив</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="authors">
+      <div class="container">
+        <h2>Авторы недели</h2>
+        <div class="authors-grid">
+          <article class="author-card">
+            <img class="author-card__avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80" alt="Анна Смирнова">
+            <h3>Анна Смирнова</h3>
+            <p class="author-card__role">Документальный портрет</p>
+          </article>
+
+          <article class="author-card">
+            <img class="author-card__avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="Дмитрий Орлов">
+            <h3>Дмитрий Орлов</h3>
+            <p class="author-card__role">Пейзаж и экспедиции</p>
+          </article>
+
+          <article class="author-card">
+            <img class="author-card__avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=80" alt="Елена Ковалёва">
+            <h3>Елена Ковалёва</h3>
+            <p class="author-card__role">Уличная фотография</p>
+          </article>
+
+          <article class="author-card">
+            <img class="author-card__avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=300&q=80" alt="Максим Волков">
+            <h3>Максим Волков</h3>
+            <p class="author-card__role">Архитектурная съёмка</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bento">
+      <div class="container">
+        <h2>Почему «Кадр»</h2>
+        <div class="bento-grid">
+          <article class="bento-card bento-card--accent bento-1">
+            <h3>Кураторский отбор без алгоритмического шума</h3>
+            <p>Каждый снимок проходит ручную модерацию редакции. Мы публикуем серии с историей создания, параметрами съёмки и заметками о работе со светом.</p>
+            <div class="bento-card__footer">Более 1 400 отобранных серий →</div>
+          </article>
+
+          <article class="bento-card bento-2">
+            <h3>EXIF-данные</h3>
+            <p>Открывайте фокусное расстояние, выдержку и диафрагму прямо под каждым кадром.</p>
+            <div class="bento-card__footer">Учиться на примерах →</div>
+          </article>
+
+          <article class="bento-card bento-3">
+            <h3>Печатные зины</h3>
+            <p>Раз в квартал выпускаем лимитированный бумажный альманах лучших работ сообщества.</p>
+            <div class="bento-card__footer">Архив выпусков →</div>
+          </article>
+
+          <article class="bento-card bento-4">
+            <h3>Открытые фотопрогулки и портфолио-ревью</h3>
+            <p>Ежемесячные встречи в десяти городах и онлайн-разборы работ от приглашённых фоторедакторов.</p>
+            <div class="bento-card__footer">Расписание встреч →</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="subscribe">
+      <div class="container">
+        <div class="subscribe-box">
+          <div>
+            <h2>Дайджест лучших кадров</h2>
+            <p class="muted">Раз в неделю присылаем 10 избранных историй и анонсы фотоконкурсов.</p>
+          </div>
+          <form class="subscribe-form" action="#">
+            <input type="email" placeholder="Ваш e-mail" required>
+            <button type="submit">Подписаться</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo">Кадр</a>
+        <p class="footer__desc">Независимая площадка для фотографов, визуальных историй и исследований современной документальной фотографии.</p>
+      </div>
+
+      <div>
+        <h3>Разделы</h3>
+        <ul>
+          <li><a href="#gallery">Галерея</a></li>
+          <li><a href="#authors">Авторы</a></li>
+          <li><a href="#bento">О проекте</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Авторам</h3>
+        <ul>
+          <li><a href="#">Предложить серию</a></li>
+          <li><a href="#">Правила отбора</a></li>
+          <li><a href="#">Печатный зин</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Контакты</h3>
+        <ul>
+          <li><a href="#">Telegram-канал</a></li>
+          <li><a href="#">Редакция</a></li>
+          <li><a href="#">Правовая информация</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
